@@ -3,11 +3,12 @@ services:
   db:
     image: postgres:latest
     # Ports to expose to the host container
+    # Since conflicting with local Postgres port is different
     ports:
-      - "5432:5432"
+      - "5434:5432"
     # If accidentally kill the running container,
     # restart with Docker Compose
     restart: always
     # Use environment variables to read configuration hence set the password
     environment:
-      POSTGRES_PASSWORD: woolieisnotinprod!
+      POSTGRES_PASSWORD: f59a149f-4cc1-4b34-88cc-e5996cd0b4c3
