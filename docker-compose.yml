@@ -1,0 +1,13 @@
+services:
+  # PostgreSQL Setup
+  db:
+    image: postgres:latest
+    # Ports to expose to the host container
+    ports:
+      - "5432:5432"
+    # If accidentally kill the running container,
+    # restart with Docker Compose
+    restart: always
+    # Use environment variables to read configuration hence set the password
+    environment:
+      POSTGRES_PASSWORD: woolieisnotinprod!
