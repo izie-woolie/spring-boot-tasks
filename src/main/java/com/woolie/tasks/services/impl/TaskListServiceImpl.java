@@ -69,4 +69,9 @@ public class TaskListServiceImpl implements TaskListService {
         existingTaskList.setUpdated(LocalDateTime.now());
         return taskListRepository.save(existingTaskList);
     }
+
+    @Override
+    public void deleteTaskList(UUID tasklistId) {
+        taskListRepository.deleteById(tasklistId);
+    }
 }

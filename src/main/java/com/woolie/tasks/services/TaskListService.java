@@ -11,4 +11,5 @@ public interface TaskListService {
     TaskList createTaskList(TaskList taskList);
     Optional<TaskList> getTaskList(UUID id);
     TaskList updateTaskList(UUID tasklistId, TaskList taskList);
+    void deleteTaskList(UUID tasklistId);
 }
